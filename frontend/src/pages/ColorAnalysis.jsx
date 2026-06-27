@@ -9,7 +9,6 @@ export default function ColorAnalysis() {
     if (initialized.current) return
     initialized.current = true
 
-    // Inject Modal logic after mount
     const fileInput = document.getElementById('fileInput')
     const fileNameDisplay = document.getElementById('fileName')
     if (fileInput) {

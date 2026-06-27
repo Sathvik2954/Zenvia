@@ -75,7 +75,6 @@ export default function Camera() {
 
           if (data.stable && data.size) {
             clearInterval(intervalRef.current)
-            // Stop camera stream
             if (stream) stream.getTracks().forEach(t => t.stop())
             setStatus(`Locked! Size: ${data.size}`)
             setTimeout(() => {
@@ -113,7 +112,6 @@ export default function Camera() {
         <p style={{ color: 'red', margin: '1rem auto', maxWidth: 500 }}>{error}</p>
       )}
 
-      {/* Live webcam feed from browser */}
       <div style={{ width: '80%', maxWidth: 640, height: 480, margin: '1.5rem auto 0', overflow: 'hidden', borderRadius: '1rem', background: '#000', position: 'relative' }}>
         <video
           ref={videoRef}

@@ -6,7 +6,6 @@ opencv-python-headless
 mediapipe==0.10.14
 numpy
 pandas
-beautifulsoup4
 Pillow
 torch
 torchvision

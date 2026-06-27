@@ -11,12 +11,10 @@ export default function Chatbot() {
   const chatHistory = useRef([])
 
   useEffect(() => {
-    // Health check
     fetch('/api').then(r => {
       setStatus(r.ok ? { text: '✅ Connected', cls: 'connected' } : { text: '❌ Backend Error', cls: 'disconnected' })
     }).catch(() => setStatus({ text: '❌ Cannot Connect', cls: 'disconnected' }))
 
-    // Welcome message
     setMessages([{ type: 'welcome' }])
   }, [])
 

@@ -145,7 +145,7 @@ export default function Result() {
         <div style={{ margin: '2rem auto', width: 40, height: 40, border: '4px solid #f3f3f3', borderTop: '4px solid #482790', borderRadius: '50%', animation: 'spin 1s linear infinite' }} />
       )}
 
-      <style>{`@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}} @media(max-width:600px){form{flex-direction:column;align-items:center} form select,form button{width:90%;max-width:300px}} {0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}} .r-modal-overlay.active{opacity:1!important;visibility:visible!important} .r-modal-overlay.active .r-modal{transform:translateY(0)!important}`}</style>
+      <style>{`@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}} @media(max-width:600px){form{flex-direction:column;align-items:center} form select,form button{width:90%;max-width:300px}} .r-modal-overlay.active{opacity:1!important;visibility:visible!important} .r-modal-overlay.active .r-modal{transform:translateY(0)!important}`}</style>
 
       {!loading && products.length > 0 && (
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: '1rem', maxWidth: 1000, margin: '2rem auto' }}>

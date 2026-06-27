@@ -1,6 +1,4 @@
 import "./Wardrobe.css"
-// Wardrobe.jsx — embeds the original virtual_wardrobe.html logic exactly,
-// with Cloudinary and Weather API keys injected from Vite env vars.
 
 import { useEffect, useRef } from 'react'
 
@@ -499,7 +497,6 @@ export default function Wardrobe() {
 
           const formattedDate = new Date(payload.schedule_date + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
 
-          // Build the exact same HTML as create_email_html() in Python
           const htmlBody = `
             <html>
             <body style="font-family: Arial; padding: 20px;">
@@ -589,7 +586,7 @@ export default function Wardrobe() {
           localStorage.setItem('lastNotification', today)
         }
       }
-    } // end initApp
+    }
   }, [])
 
   return (
